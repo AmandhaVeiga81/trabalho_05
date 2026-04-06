@@ -3,86 +3,90 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>App Avatar - Trilogia</title>
+<title>Mundo de Avatar</title>
+<!-- Fontes inspiradas em sci-fi e fluídas -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <h1>App Avatar - Trilogia</h1>
+    <h1>Avatar</h1>
+    <nav>
+        <a href="#personagens">Personagens</a>
+        <a href="#povos">Povos</a>
+        <a href="#animais">Animais</a>
+        <a href="#historia">História</a>
+        <a href="#eywa">Eywa</a>
+    </nav>
 </header>
 
-<nav>
-  <button onclick="showSection('personagens')">Personagens</button>
-  <button onclick="showSection('animais')">Animais</button>
-  <button onclick="showSection('historias')">Histórias</button>
-</nav>
-
-<section id="personagens" class="active">
-  <h2>Principais Personagens</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Jake Sully</h3>
-      <p>Ex-fuzileiro paraplégico que se torna parte dos Na'vi através do avatar.</p>
+<!-- Sessão Personagens -->
+<section id="personagens">
+    <h2>Personagens</h2>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/d/d6/Jake_Sully.jpg" alt="Jake Sully">
+            <h3>Jake Sully</h3>
+            <p>Ex-fuzileiro paralisado, se torna avatar para interagir com os Na'vi.</p>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/4/44/Neytiri.jpg" alt="Neytiri">
+            <h3>Neytiri</h3>
+            <p>Filha do chefe e guerreira habilidosa, guia Jake em Pandora.</p>
+        </div>
     </div>
-    <div class="card">
-      <h3>Neytiri</h3>
-      <p>Filha do chefe dos Omaticaya, guerreira e guia de Jake na cultura Na'vi.</p>
-    </div>
-    <div class="card">
-      <h3>Dr. Grace Augustine</h3>
-      <p>Cientista especialista na cultura Na'vi e defensora de Pandora.</p>
-    </div>
-  </div>
 </section>
 
+<!-- Sessão Povos e Líderes -->
+<section id="povos">
+    <h2>Povos e Líderes</h2>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/2/2e/Tsu%27tey.jpg" alt="Tsu'tey">
+            <h3>Tsu'tey</h3>
+            <p>Líder guerreiro do clã Omaticaya, defensor da tradição.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Sessão Animais -->
 <section id="animais">
-  <h2>Animais de Pandora</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Ikran (Banshee)</h3>
-      <p>Dragão voador que os Na'vi montam em rituais de caça e voo.</p>
+    <h2>Animais de Pandora</h2>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/8/81/Banshee-avatar.jpg" alt="Banshee">
+            <h3>Banshee</h3>
+            <p>Répteis voadores, companheiros de caça dos Na'vi.</p>
+        </div>
     </div>
-    <div class="card">
-      <h3>Direhorse</h3>
-      <p>Cavalo gigante de seis pernas usado pelos Na'vi para transporte terrestre.</p>
-    </div>
-    <div class="card">
-      <h3>Thanator</h3>
-      <p>Predador feroz de Pandora, respeitado e temido por todos os habitantes.</p>
-    </div>
-  </div>
 </section>
 
-<section id="historias">
-  <h2>Breves Histórias</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Jake se une aos Na'vi</h3>
-      <p>Jake aprende a cultura Na'vi e decide proteger Pandora contra os humanos invasores.</p>
+<!-- Sessão História -->
+<section id="historia">
+    <h2>História dos Filmes</h2>
+    <div class="timeline">
+        <div class="event">
+            <h3>Chegada de Jake a Pandora</h3>
+            <p>Jake se conecta com seu avatar e conhece os Na'vi.</p>
+        </div>
+        <div class="event">
+            <h3>Conflito com humanos</h3>
+            <p>Mineração e destruição ameaçam o planeta e os Na'vi.</p>
+        </div>
     </div>
-    <div class="card">
-      <h3>Batalha por Pandora</h3>
-      <p>Os Na'vi e Jake enfrentam a RDA para salvar a floresta e suas criaturas.</p>
-    </div>
-    <div class="card">
-      <h3>Conexão com Eywa</h3>
-      <p>A ligação espiritual entre os Na'vi e a natureza de Pandora é central para a sobrevivência do planeta.</p>
-    </div>
-  </div>
+</section>
+
+<!-- Sessão Eywa -->
+<section id="eywa" class="eywa">
+    <h2>Eywa</h2>
+    <p>A consciência espiritual que conecta toda a vida em Pandora.  
+       Cada árvore, cada criatura faz parte desse equilíbrio sagrado.</p>
 </section>
 
 <footer>
-  <p>App Educativo Avatar - Todos os direitos reservados</p>
+    © 2026 Mundo de Avatar
 </footer>
-
-<script>
-function showSection(id) {
-  const sections = document.querySelectorAll('section');
-  sections.forEach(sec => sec.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-}
-</script>
 
 </body>
 </html>
