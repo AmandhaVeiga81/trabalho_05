@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App Avatar - Trilogia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>App Avatar - Trilogia</h1>
+</header>
+
+<nav>
+  <button onclick="showSection('personagens')">Personagens</button>
+  <button onclick="showSection('animais')">Animais</button>
+  <button onclick="showSection('historias')">Histórias</button>
+</nav>
+
+<section id="personagens" class="active">
+  <h2>Principais Personagens</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Jake Sully</h3>
+      <p>Ex-fuzileiro paraplégico que se torna parte dos Na'vi através do avatar.</p>
+    </div>
+    <div class="card">
+      <h3>Neytiri</h3>
+      <p>Filha do chefe dos Omaticaya, guerreira e guia de Jake na cultura Na'vi.</p>
+    </div>
+    <div class="card">
+      <h3>Dr. Grace Augustine</h3>
+      <p>Cientista especialista na cultura Na'vi e defensora de Pandora.</p>
+    </div>
+  </div>
+</section>
+
+<section id="animais">
+  <h2>Animais de Pandora</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Ikran (Banshee)</h3>
+      <p>Dragão voador que os Na'vi montam em rituais de caça e voo.</p>
+    </div>
+    <div class="card">
+      <h3>Direhorse</h3>
+      <p>Cavalo gigante de seis pernas usado pelos Na'vi para transporte terrestre.</p>
+    </div>
+    <div class="card">
+      <h3>Thanator</h3>
+      <p>Predador feroz de Pandora, respeitado e temido por todos os habitantes.</p>
+    </div>
+  </div>
+</section>
+
+<section id="historias">
+  <h2>Breves Histórias</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Jake se une aos Na'vi</h3>
+      <p>Jake aprende a cultura Na'vi e decide proteger Pandora contra os humanos invasores.</p>
+    </div>
+    <div class="card">
+      <h3>Batalha por Pandora</h3>
+      <p>Os Na'vi e Jake enfrentam a RDA para salvar a floresta e suas criaturas.</p>
+    </div>
+    <div class="card">
+      <h3>Conexão com Eywa</h3>
+      <p>A ligação espiritual entre os Na'vi e a natureza de Pandora é central para a sobrevivência do planeta.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>App Educativo Avatar - Todos os direitos reservados</p>
+</footer>
+
+<script>
+function showSection(id) {
+  const sections = document.querySelectorAll('section');
+  sections.forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
