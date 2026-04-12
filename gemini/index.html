@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDSburger</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-nav">
+            <div class="cart-icon" onclick="toggleModal('cart-modal')">
+                🛒 <span id="cart-count">0</span>
+            </div>
+            <h1 class="brand-name">TDSburger</h1>
+            <div class="chat-icon" onclick="toggleModal('chat-modal')">
+                💬
+            </div>
+        </div>
+
+        <div class="logo-container">
+            <div class="main-logo">🍔🥤</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="grid-row">
+            <div class="card" onclick="openSection('Acompanhamentos')">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=300&h=200&fit=crop" alt="Batata Frita">
+                <h2>Acompanhamentos</h2>
+            </div>
+            <div class="card" onclick="openSection('Menu')">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=300&h=200&fit=crop" alt="Hambúrguer">
+                <h2>Menu</h2>
+            </div>
+        </section>
+
+        <section class="grid-row">
+            <div class="card" onclick="openSection('Bebidas')">
+                <img src="https://images.unsplash.com/photo-1437419764061-2473afe69fc2?q=80&w=300&h=200&fit=crop" alt="Bebidas">
+                <h2>Bebidas</h2>
+            </div>
+            <div class="card" onclick="openSection('Promoções')">
+                <div class="promo-badge">OFERTA</div>
+                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=300&h=200&fit=crop" alt="Combo">
+                <h2>Promoções</h2>
+            </div>
+        </section>
+
+        <section class="reviews">
+            <h3>Avalie sua experiência</h3>
+            <div class="stars" id="star-rating">
+                <span class="star" data-value="1">★</span>
+                <span class="star" data-value="2">★</span>
+                <span class="star" data-value="3">★</span>
+                <span class="star" data-value="4">★</span>
+                <span class="star" data-value="5">★</span>
+            </div>
+            <button onclick="sendReview()">Enviar Avaliação</button>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleModal('cart-modal')">&times;</span>
+            <h2>Seu Carrinho</h2>
+            <div id="cart-items">O carrinho está vazio.</div>
+        </div>
+    </div>
+
+    <div id="chat-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleModal('chat-modal')">&times;</span>
+            <h2>Fale Conosco</h2>
+            <textarea placeholder="Digite sua mensagem..."></textarea>
+            <button>Enviar Mensagem</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
