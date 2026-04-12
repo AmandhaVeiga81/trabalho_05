@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hamburger - Promoção do Dia</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- TOPO -->
+<header class="topo">
+
+    <!-- Perfil -->
+    <div class="perfil">
+        <span>👤 Usuário</span>
+        <small>Bem-vindo!</small>
+    </div>
+
+    <!-- Banner -->
+    <div class="banner">
+
+        <div class="texto-banner">
+
+            <h1>🍔 Hamburger</h1>
+            <h2>Promoção do Dia</h2>
+
+            <div class="preco">
+                R$ 19,90
+            </div>
+
+        </div>
+
+        <div class="imagens-banner">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/877/877951.png" alt="Hamburguer">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/2405/2405479.png" alt="Refrigerante">
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- LAYOUT PRINCIPAL -->
+<main class="layout">
+
+    <!-- LATERAL ESQUERDA -->
+    <aside class="menu-lateral">
+
+        <h3>Itens Rápidos</h3>
+
+        <div class="item">
+            <span>Batata Média</span>
+            <span>R$ 10</span>
+            <button onclick="addItem('Batata Média',10)">+</button>
+        </div>
+
+        <div class="item">
+            <span>Batata Cheddar</span>
+            <span>R$ 14</span>
+            <button onclick="addItem('Batata Cheddar',14)">+</button>
+        </div>
+
+        <div class="item">
+            <span>Refrigerante</span>
+            <span>R$ 7</span>
+            <button onclick="addItem('Refrigerante',7)">+</button>
+        </div>
+
+    </aside>
+
+
+
+    <!-- ÁREA CENTRAL -->
+    <section class="cardapio">
+
+        <h2>Cardápio</h2>
+
+        <div class="grid-produtos">
+
+            <div class="produto">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/5787/5787016.png">
+
+                <h4>X-Burger</h4>
+
+                <p class="estrelas">
+                    ⭐⭐⭐⭐⭐
+                </p>
+
+                <button onclick="addItem('X-Burger',18)">
+                    Adicionar
+                </button>
+
+            </div>
+
+
+            <div class="produto">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png">
+
+                <h4>Batata Frita</h4>
+
+                <p class="estrelas">
+                    ⭐⭐⭐⭐☆
+                </p>
+
+                <button onclick="addItem('Batata Frita',12)">
+                    Adicionar
+                </button>
+
+            </div>
+
+
+            <div class="produto">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+
+                <h4>X-Salada</h4>
+
+                <p class="estrelas">
+                    ⭐⭐⭐⭐⭐
+                </p>
+
+                <button onclick="addItem('X-Salada',20)">
+                    Adicionar
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- LATERAL DIREITA -->
+    <aside class="carrinho">
+
+        <h3>🛒 Carrinho</h3>
+
+        <div id="cart-items"></div>
+
+        <h4>Extras</h4>
+
+        <div class="extra">
+            Carne (+R$5)
+            <button onclick="addItem('Extra Carne',5)">+</button>
+        </div>
+
+        <div class="extra">
+            Molho (+R$2)
+            <button onclick="addItem('Extra Molho',2)">+</button>
+        </div>
+
+        <div class="extra">
+            Tomate (+R$1)
+            <button onclick="addItem('Extra Tomate',1)">+</button>
+        </div>
+
+        <h3 id="total">
+            Total: R$ 0
+        </h3>
+
+    </aside>
+
+</main>
+
+
+
+<!-- RODAPÉ -->
+<footer class="rodape">
+
+    <h2>Combos Promocionais</h2>
+
+    <div class="combos">
+
+        <div class="combo">
+            🍔🍟🥤
+            <p>Combo Família</p>
+            <span>R$ 39</span>
+        </div>
+
+        <div class="combo">
+            🍔🍔🥤
+            <p>Combo Duplo</p>
+            <span>R$ 29</span>
+        </div>
+
+        <div class="combo">
+            🍔🍟
+            <p>Combo Individual</p>
+            <span>R$ 22</span>
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
