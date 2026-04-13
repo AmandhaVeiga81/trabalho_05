@@ -1,51 +1,116 @@
-let cart = [];
-let total = 0;
 
-function addItem(nome, preco) {
+let carrinho = [];
 
-    let item = cart.find(p => p.nome === nome);
 
-    if (item) {
+/* CARRINHO */
 
-        item.qtd++;
+document.getElementById("cartBtn").onclick = () => {
+document.getElementById("cart").style.display = "block";
+};
 
-    } else {
+function fecharCarrinho() {
+document.getElementById("cart").style.display = "none";
+}
 
-        cart.push({
-            nome: nome,
-            preco: preco,
-            qtd: 1
-        });
 
-    }
 
-    total += preco;
+/* CHAT */
 
-    atualizarCarrinho();
+document.getElementById("chatBtn").onclick = () => {
+document.getElementById("chat").style.display = "block";
+};
+
+function fecharChat() {
+document.getElementById("chat").style.display = "none";
+}
+
+function enviarMensagem() {
+
+let input = document.getElementById("msgInput");
+let chatBox = document.getElementById("chatBox");
+
+if(input.value !== "") {
+
+let msg = document.createElement("p");
+msg.textContent = "Cliente: " + input.value;
+
+chatBox.appendChild(msg);
+
+input.value = "";
+
+chatBox.scrollTop = chatBox.scrollHeight;
+
+}
 
 }
 
 
 
-function atualizarCarrinho() {
+/* ABRIR MENUS */
 
-    let container =
-        document.getElementById("cart-items");
+function abrirAcompanhamentos() {
 
-    container.innerHTML = "";
+alert("Abrindo Acompanhamentos:\nBatata frita\nOnion rings\nMolhos");
 
-    cart.forEach(item => {
+adicionarCarrinho("Batata frita");
 
-        let div = document.createElement("div");
+}
 
-        div.innerHTML =
-            `${item.nome} (${item.qtd}) - R$ ${item.preco * item.qtd}`;
+function abrirMenu() {
 
-        container.appendChild(div);
+alert("Abrindo Menu:\nHambúrguer clássico\nX-Bacon\nDuplo cheddar");
 
-    });
+adicionarCarrinho("Hambúrguer");
 
-    document.getElementById("total").innerText =
-        "Total: R$ " + total;
+}
+
+function abrirBebidas() {
+
+alert("Abrindo Bebidas:\nRefrigerante\nSuco\nMilkshake");
+
+adicionarCarrinho("Refrigerante");
+
+}
+
+function abrirPromocoes() {
+
+alert("Promoção do dia:\nCombo Burger + Batata + Refri");
+
+adicionarCarrinho("Combo promoção");
+
+}
+
+
+
+/* CARRINHO */
+
+function adicionarCarrinho(item) {
+
+carrinho.push(item);
+
+let lista = document.getElementById("cartItems");
+
+lista.innerHTML = "";
+
+carrinho.forEach(prod => {
+
+let li = document.createElement("li");
+
+li.textContent = prod;
+
+lista.appendChild(li);
+
+});
+
+}
+
+
+
+/* AVALIAÇÃO */
+
+function avaliar(nota) {
+
+document.getElementById("resultado").textContent =
+"Você avaliou com " + nota + " estrelas ⭐";
 
 }

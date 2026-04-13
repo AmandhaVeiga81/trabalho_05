@@ -1,229 +1,98 @@
-/* CORES QUE ABREM O APETITE */
-
-:root {
-    --vermelho: #d62828;
-    --amarelo: #ffba08;
-    --laranja: #f77f00;
-}
-
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #fff8f0;
+font-family: Arial, sans-serif;
+margin: 0;
+background: #fff5f0;
+text-align: center;
 }
 
 /* TOPO */
 
-.topo {
-    background: var(--vermelho);
-    color: white;
-    padding: 10px;
-
-    display: flex;
-    align-items: center;
-    gap: 20px;
+header {
+background: linear-gradient(90deg, #ff4500, #ff8c00);
+padding: 15px;
+color: white;
 }
 
-.perfil {
-    background: rgba(255,255,255,0.2);
-    padding: 10px;
-    border-radius: 10px;
+.titulo {
+font-size: 40px;
+margin: 5px;
 }
 
-.banner {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex: 1;
+.logo {
+font-size: 50px;
+margin: 10px;
 }
 
-.texto-banner h1 {
-    margin: 0;
+/* ÍCONES */
+
+.top-icons {
+display: flex;
+justify-content: space-between;
+padding: 0 20px;
+font-size: 30px;
+cursor: pointer;
 }
 
-.preco {
-    background: var(--amarelo);
-    color: black;
-    padding: 8px 15px;
-    border-radius: 10px;
-    font-weight: bold;
-    width: fit-content;
+/* CARDS */
+
+.menu-container {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+padding: 20px;
 }
 
-.imagens-banner img {
-    width: 80px;
-    margin-left: 10px;
+.card {
+background: white;
+border-radius: 15px;
+padding: 15px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+cursor: pointer;
+transition: 0.3s;
 }
 
-
-
-/* LAYOUT */
-
-.layout {
-
-    display: grid;
-
-    grid-template-columns:
-        220px
-        1fr
-        260px;
-
-    gap: 15px;
-
-    padding: 15px;
+.card:hover {
+transform: scale(1.05);
 }
 
-
-
-/* MENU LATERAL */
-
-.menu-lateral {
-
-    background: white;
-    padding: 15px;
-    border-radius: 10px;
-
+.card img {
+width: 120px;
 }
 
-.item {
+/* POPUPS */
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    margin: 10px 0;
+.popup {
+display: none;
+position: fixed;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+background: white;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 0 15px rgba(0,0,0,0.3);
+width: 300px;
+z-index: 10;
 }
 
-.item button {
+/* CHAT */
 
-    background: var(--laranja);
-    color: white;
-
-    border: none;
-
-    padding: 5px 10px;
-
-    cursor: pointer;
-
-    border-radius: 5px;
+#chatBox {
+height: 150px;
+overflow-y: auto;
+border: 1px solid #ccc;
+margin-bottom: 10px;
+padding: 5px;
 }
 
+/* AVALIAÇÕES */
 
-
-/* CARDÁPIO */
-
-.cardapio {
-
-    background: white;
-    padding: 15px;
-    border-radius: 10px;
-
+.avaliacoes {
+background: #ffe0cc;
+padding: 20px;
 }
 
-.grid-produtos {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 15px;
-}
-
-.produto {
-
-    border: 1px solid #ddd;
-    padding: 10px;
-
-    border-radius: 10px;
-
-    text-align: center;
-}
-
-.produto img {
-
-    width: 90px;
-}
-
-.produto button {
-
-    background: var(--vermelho);
-    color: white;
-
-    border: none;
-
-    padding: 6px 12px;
-
-    margin-top: 5px;
-
-    cursor: pointer;
-
-    border-radius: 5px;
-}
-
-
-
-/* CARRINHO */
-
-.carrinho {
-
-    background: white;
-    padding: 15px;
-
-    border-radius: 10px;
-}
-
-.extra {
-
-    display: flex;
-
-    justify-content: space-between;
-
-    margin: 5px 0;
-}
-
-.extra button {
-
-    background: var(--amarelo);
-
-    border: none;
-
-    padding: 5px;
-
-    cursor: pointer;
-}
-
-
-
-/* RODAPÉ */
-
-.rodape {
-
-    background: var(--vermelho);
-
-    color: white;
-
-    padding: 20px;
-
-    text-align: center;
-}
-
-.combos {
-
-    display: flex;
-
-    justify-content: center;
-
-    gap: 20px;
-
-    margin-top: 10px;
-}
-
-.combo {
-
-    background: var(--laranja);
-
-    padding: 10px;
-
-    border-radius: 10px;
+.stars span {
+font-size: 30px;
+cursor: pointer;
 }
